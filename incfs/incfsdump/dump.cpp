@@ -26,10 +26,10 @@
 #include <errno.h>
 #include <libgen.h>
 #include <openssl/sha.h>
+#include <poll.h>
 #include <selinux/android.h>
 #include <selinux/selinux.h>
 #include <sys/mount.h>
-#include <sys/poll.h>
 #include <sys/stat.h>
 #include <sys/syscall.h>
 #include <sys/types.h>
